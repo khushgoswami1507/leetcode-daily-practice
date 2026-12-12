@@ -1,3 +1,4 @@
+-- LeetCode 1581 - Customers Who Visited but Did Not Make Any Transactions
 SELECT customer_id,
        COUNT(transaction_id) AS count_no_trans
 FROM Transactions t
